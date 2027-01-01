@@ -5,7 +5,9 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - room.py
+      - studio.py
+      - lettering.py
+      - assets/studio.png
       - .github/workflows/window.yml
 permissions:
   contents: write
@@ -15,8 +17,8 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: python3 -m pip install Pillow
-      - run: python3 room.py
+      - run: python3 -m pip install Pillow==13.0.0
+      - run: python3 studio.py
       - name: Publish the latest reading
         run: |
           git config user.name "github-actions[bot]"
