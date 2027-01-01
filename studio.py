@@ -158,10 +158,13 @@ def render(weather, path="assets/window.gif"):
         pen = ImageDraw.Draw(frame)
         if t%6<3:
             pen.rectangle((387,139,388,141),"#8ef8d4")
-        # Move only the key-side fingertips, keeping wrists and arms anchored.
-        for i,(x,y) in enumerate([(380,161),(397,157)]):
+        if t in (14, 37):
+            pen.rectangle((414,130,419,138),frame.getpixel((412,137)))
+            pen.line((415,134,419,134),"#190e1a",2)
+        # Animate the two fingertips at the keyboard.
+        for i,(x,y) in enumerate([(386,162),(397,159)]):
             if (t+i*2)%5<2:
-                pen.line((x,y,x+3,y-1),"#ffba65",2)
+                pen.line((x,y,x+3,y-1),"#ffac62",2)
                 pen.point((x,y+1),"#49233b")
         ginger(pen,t)
         frames.append(frame)
