@@ -11,3 +11,7 @@ My favorite part of building a product is finding the step I can take out. Somet
 ![Mobile development with Expo and Ionic, web development with React and Next.js, and server development with Node.js](assets/desk.png)
 
 I work mostly in **TypeScript**, with **Tailwind CSS** for styling. I’m open to collaboration on mobile, web, and AI projects.
+
+[![Kaustabh’s public GitHub activity, repository totals, pull requests, issues, and most-used primary languages](assets/stats.png)](https://github.com/kaustabhws?tab=overview)
+
+<sub>[Updated daily](https://github.com/kaustabhws/kaustabhws/actions/workflows/stats.yml) · Public GitHub activity only. Commits count indexed commits by me on default branches. Stars and forks are totals across my public repos. Each original repo with a detected language counts once.</sub>
